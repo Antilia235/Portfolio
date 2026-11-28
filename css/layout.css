@@ -13,8 +13,6 @@ nav{
 position:fixed; top: 0; left: 0; display:flex; gap:1.5rem; padding:1rem; flex-direction: column; box-sizing:border-box; height: 100vh; width:100px; background-color: black; justify-content: space-between;
 }
 
-.menu{display: flex; flex-direction: column; padding: 1.5rem;}
-
 nav a {
   text-decoration: none;
   padding: 1rem;
@@ -24,11 +22,14 @@ nav a {
   transform: rotate(180deg);
 }
 
-nav a.menu :hover {
+.menu{display: flex; flex-direction: column; padding: 1.5rem;}
+
+
+.menu :hover {
   color: greenyellow;
 }
 
-nav a.nom{font-size: 1.3rem;}
+.nom{font-size: 1.3rem;}
 
 main img{justify-content: space-evenly;}
 
