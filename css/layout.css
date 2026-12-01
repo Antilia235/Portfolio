@@ -26,14 +26,14 @@ nav a {
 
 
 .menu :hover {
-  color: greenyellow;
+  color: rgb(255, 77, 0);
 }
 
 .nom{font-size: 1.3rem;}
 
 main img{justify-content: space-evenly;}
 
-header{margin-left:100px; width: 100%; background-color:aqua;}
+header{margin-left:100px; width: 100%; background-color:rgb(255, 148, 61);}
 
-main{margin-left:100px; width: 100%; background-color: aquamarine; min-height: 1500px;}
+main{margin-left:100px; width: 100%; background-color: rgb(255, 77, 0); min-height: 1500px;}
 main p{color:black;}
