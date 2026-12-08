@@ -1,0 +1,21 @@
+header{margin-left:100px; width: 100%; background-color:rgb(255, 148, 61);}
+
+
+nav{
+position:fixed; top: 0; left: 0; display:flex; gap:1.5rem; padding:1rem; flex-direction: column; box-sizing:border-box; height: 100vh; width:100px; background-color: black; justify-content: space-between;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 1rem;
+  color: white;
+  font-weight: bold;
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+}
+
+.menu{display: flex; flex-direction: column; padding: 1.5rem;}
+
+
+.menu :hover {
+  color: rgb(230, 0, 255); }
