@@ -27,6 +27,7 @@ main a {
     padding: 0.8rem 1rem;
     background-color: rgba(255, 0, 0, 0.85);
     color: white;
+    font-size: 16px;
     transform: translateY(100%);   
     /* caché sous l'image */
 
@@ -105,3 +106,21 @@ main a.defile4:hover img:nth-child(1) { animation: defile4 0.8s linear infinite;
 main a.defile4:hover img:nth-child(2) { animation: defile4 0.8s linear infinite -0.6s; }
 main a.defile4:hover img:nth-child(3) { animation: defile4 0.8s linear infinite -0.4s; }
 main a.defile4:hover img:nth-child(4) { animation: defile4 0.8s linear infinite -0.2s; }
+
+
+
+
+
+/* tablette : 3 colonnes */
+@media (max-width: 1000px) {
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* téléphone : 1 colonne */
+@media (max-width: 600px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}  
