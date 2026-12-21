@@ -1,10 +1,15 @@
+/* -------------------------PROJETS-------------------------- */
+
+
+
+
 main {
     /* afficher le main en grille */
     display:grid;
     grid-template-columns: repeat(5, 1fr) ;
     flex: 1; /* occupe le reste de l'écran à côté du main */
     min-width: 0; /* peut rétrécir jusqu'à dipasraître */
-     align-content: start; /* les lignes gardent la hauteur de leurs images */
+    align-content: start; /* les lignes gardent la hauteur de leurs images */
 
 }
 
