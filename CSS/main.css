@@ -114,7 +114,8 @@ main a.defile4:hover img:nth-child(4) { animation: defile4 0.8s linear infinite 
 
 
 
-
+/* ---------------MEDIA QUERIES------------------------ */
+/* --------LA GRILLE---------- */
 
 /* tablette : 3 colonnes */
 @media (max-width: 1000px) {
@@ -129,3 +130,6 @@ main a.defile4:hover img:nth-child(4) { animation: defile4 0.8s linear infinite 
         grid-template-columns: 1fr;
     }
 }  
+
+/* ---------BARRE LATERALE----------- */
+@media ()

@@ -24,6 +24,7 @@ aside {
     flex-shrink: 0;   /* ne rétrécit jamais */
     position: sticky; /* reste visible au scroll */
     top: 0; /*colle en haut du scroll*/
+    height: 100dvh; /* hauteur dynamique, s'adapte à la hauteur de chaque appareil */
 }
 
 /* le menu de navigation */
