@@ -26,7 +26,7 @@ main a {
     left: 0;
     right: 0;
     bottom: 0;
-    z-index: 1; 
+    z-index: 10; 
     /* tout au-dessus des images superposées */
 
     padding: 0.8rem 1rem;
@@ -64,31 +64,37 @@ main a.defile img:not(:first-child) {
 /* toute image qui n'est pas la première de son lien */
     position: absolute;
     inset: 0;
-    opacity:0;
 }
 
-@keyframes defile {
-    0%        { opacity: 0; }
-    10%, 25%  { opacity: 1; }
-    35%, 100% { opacity: 0; }
+/* ordre d'empilement : la 1re au-dessus, la 4e tout en dessous */
+main a.defile img:nth-child(1) { position: relative; z-index: 3; }
+main a.defile img:nth-child(2) { z-index: 2; }
+main a.defile img:nth-child(3) { z-index: 1; }
+/* la 4e n'a pas d'animation : elle est révélée quand les 3 autres sont parties */
+
+/* chaque image s'efface à son tour, puis revient en fondu à la fin du cycle */
+@keyframes defile1 {
+    0%, 20%   { opacity: 1; }
+    25%, 95%  { opacity: 0; }
+    100%      { opacity: 1; }
+}
+@keyframes defile2 {
+    0%, 45%   { opacity: 1; }
+    50%, 95%  { opacity: 0; }
+    100%      { opacity: 1; }
+}
+@keyframes defile3 {
+    0%, 70%   { opacity: 1; }
+    75%, 95%  { opacity: 0; }
+    100%      { opacity: 1; }
 }
 
-main a.defile:hover img:nth-child(1) {
-    animation: defile 4s linear infinite; 
-}
+main a.defile:hover img:nth-child(1) { animation: defile1 4s linear infinite; }
+main a.defile:hover img:nth-child(2) { animation: defile2 4s linear infinite; }
+main a.defile:hover img:nth-child(3) { animation: defile3 4s linear infinite; }
 
-main a.defile:hover img:nth-child(2) { 
-    animation: defile 4s linear infinite -3s; 
-}
 
-main a.defile:hover img:nth-child(3) { 
-    animation: defile 4s linear infinite -2s; 
-}
-
-main a.defile:hover img:nth-child(4) {
-    animation: defile 4s linear infinite -1s;
-}
-
+/* AUTRE ANIMATION PHOTOS  */
 
 
 main a.defile4 {

@@ -3,7 +3,7 @@
 	padding: 0;}
 
 body {
-    height:100vh;
+    min-height:100vh;
 	margin:0;
 	padding:0;
     font-family: 'Space Grotesk', sans-serif;
@@ -21,7 +21,7 @@ main {
 }
 
 .presentation {
-    padding: 2rem 0.5rem;
+    padding: 2rem;
     color: red;
 }
 
@@ -29,18 +29,21 @@ main {
     font-size: 50px;
     font-weight: bolder;
     font-style: italic;
-
+    font-size: clamp(1.5rem, 5.8vw, 50px);
 }
 
-
+.presentation h2 {
+    font-size: clamp(0.9rem, 2vw, 1.5rem);
+}
 
 
 .contact{
     padding:2rem 6rem;
+    position: relative;
+    z-index: 1;
 }
 
 .contact h2{
-    
     font-size: larger;
     font-weight: light;
 }
@@ -58,8 +61,52 @@ main {
 .contact p:last-child a{
     padding: 4rem 0rem;
     color:black;
+}
+
+.barre {
+    position: absolute;
+    background-color: red;
+    width: 0px;
+    height: 30px;
+    display: flex;
+    justify-content: flex-end;
+    top: auto;
 
 }
+
+.contact p a:hover {
+    transition-delay: 0.1s;
+    color: white;
+}
+
+/* si dans le body le lien est survolé : la barre prend ces propriétés */
+
+body:has(.lien-behance:hover) .barre {
+    width : 300px;
+    top: 75px;
+    transition: width 0.4s ease;
+}
+
+body:has(.lien-insta:hover) .barre {
+    width: 300px;
+    top: 128px;
+    transition: width 0.4s ease;
+}
+
+body:has(.lien-linkedin:hover) .barre {
+    width: 300px;
+    top: 181px;
+    transition: width 0.4s ease;
+}
+
+body:has(.mail:hover) .barre {
+    width: 300px;
+    top: 280px;
+    background-color: black;
+    transition: width 0.4s ease;
+}
+
+
 
 
 /* ---------------------MEDIA QUERIES-------------------- */
@@ -67,7 +114,31 @@ main {
 @media (max-width: 1000px) {
     main {
         grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
     }
+    .presentation { 
+        padding: 2rem;
+
+    }
+    .contact {
+        padding: 2rem;
+    }
+
+    .barre {
+        display: none;
+    }
+
+    .contact p a:hover{
+       color :black;
+       font-weight: bold;
+    }
+
+    .contact p:last-child a:hover {
+        color:red;
+        font-weight: bold;
+    }
+
 }
 
 
